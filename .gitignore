@@ -1,0 +1,6 @@
+node_modules/
+vendor/
+reports/
+out/
+scratch-mime/
+*.log

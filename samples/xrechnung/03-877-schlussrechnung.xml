@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ubl:Invoice xmlns:ubl="urn:oasis:names:specification:ubl:schema:xsd:Invoice-2" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2">
+  <cbc:CustomizationID>urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0</cbc:CustomizationID>
+  <cbc:ProfileID>urn:fdc:peppol.eu:2017:poacc:billing:01:1.0</cbc:ProfileID>
+  <cbc:ID>SR-2026-117</cbc:ID>
+  <cbc:IssueDate>2026-07-10</cbc:IssueDate>
+  <cbc:DueDate>2026-08-09</cbc:DueDate>
+  <cbc:InvoiceTypeCode>877</cbc:InvoiceTypeCode>
+  <cbc:Note>Schlussrechnung (Bauleistung) – kumulierter Leistungsstand.</cbc:Note>
+  <cbc:Note>Abzug der vereinnahmten Teilentgelte und der darauf entfallenden Steuerbeträge (§ 14 Abs. 5 S. 2 UStG): AR-2026-117-01 vom 2026-04-02: Entgelt 17.514,39 EUR, USt 3.327,73 EUR; AR-2026-117-02 vom 2026-05-04: Entgelt 22.573,19 EUR, USt 4.288,91 EUR. Summe: Entgelt 40.087,58 EUR, USt 7.616,64 EUR, brutto 47.704,22 EUR = Vorauszahlungsbetrag (BT-113). Aufstellung siehe Anlage &quot;Abzug-Teilentgelte.csv&quot;.</cbc:Note>
+  <cbc:Note>Vertraglicher Sicherheitseinbehalt 5 % der Bruttoabrechnungssumme = 3.960,65 EUR. Der Einbehalt mindert nicht das Entgelt und nicht die Umsatzsteuer; er betrifft ausschließlich die Zahlung.</cbc:Note>
+  <cbc:DocumentCurrencyCode>EUR</cbc:DocumentCurrencyCode>
+  <cbc:BuyerReference>04011000-1234512345-06</cbc:BuyerReference>
+  <cac:InvoicePeriod>
+    <cbc:StartDate>2026-03-01</cbc:StartDate>
+    <cbc:EndDate>2026-06-30</cbc:EndDate>
+  </cac:InvoicePeriod>
+  <cac:OrderReference>
+    <cbc:ID>BEST-4711</cbc:ID>
+  </cac:OrderReference>
+  <cac:BillingReference>
+    <cac:InvoiceDocumentReference>
+      <cbc:ID>AR-2026-117-01</cbc:ID>
+      <cbc:IssueDate>2026-04-02</cbc:IssueDate>
+    </cac:InvoiceDocumentReference>
+  </cac:BillingReference>
+  <cac:BillingReference>
+    <cac:InvoiceDocumentReference>
+      <cbc:ID>AR-2026-117-02</cbc:ID>
+      <cbc:IssueDate>2026-05-04</cbc:IssueDate>
+    </cac:InvoiceDocumentReference>
+  </cac:BillingReference>
+  <cac:ContractDocumentReference>
+    <cbc:ID>BV-2026-117</cbc:ID>
+  </cac:ContractDocumentReference>
+  <cac:AdditionalDocumentReference>
+    <cbc:ID>Anlage-1</cbc:ID>
+    <cbc:DocumentDescription>Abzug vereinnahmter Teilentgelte und Steuerbeträge</cbc:DocumentDescription>
+    <cac:Attachment>
+      <cbc:EmbeddedDocumentBinaryObject mimeCode="text/csv" filename="Abzug-Teilentgelte.csv">77u/UmVjaG51bmdzbnVtbWVyO1JlY2hudW5nc2RhdHVtO1phaGx1bmdzZGF0dW07VGVpbGVudGdlbHQgbmV0dG8gRVVSO1VTdCBFVVI7QnJ1dHRvIEVVUg0KQVItMjAyNi0xMTctMDE7MjAyNi0wNC0wMjsyMDI2LTA0LTIwOzE3LjUxNCwzOTszLjMyNyw3MzsyMC44NDIsMTINCkFSLTIwMjYtMTE3LTAyOzIwMjYtMDUtMDQ7MjAyNi0wNS0yMjsyMi41NzMsMTk7NC4yODgsOTE7MjYuODYyLDEwDQpTdW1tZTs7OzQwLjA4Nyw1ODs3LjYxNiw2NDs0Ny43MDQsMjINCg==</cbc:EmbeddedDocumentBinaryObject>
+    </cac:Attachment>
+  </cac:AdditionalDocumentReference>
+  <cac:AdditionalDocumentReference>
+    <cbc:ID>Anlage-2</cbc:ID>
+    <cbc:DocumentDescription>Leistungsstand je LV-Position (kumuliert)</cbc:DocumentDescription>
+    <cac:Attachment>
+      <cbc:EmbeddedDocumentBinaryObject mimeCode="text/csv" filename="Leistungsstand.csv">77u/T1o7S3VyenRleHQ7RWluaGVpdDtMVi1NZW5nZTtNZW5nZSBrdW11bGllcnQ7RVAgRVVSO0JldHJhZyBrdW11bGllcnQgRVVSDQowMS4wMDEwO0JhdXN0ZWxsZW5laW5yaWNodHVuZztwc2NoOzE7MTsyLjUwMCwwMDsyLjUwMCwwMA0KMDEuMDAyMDtPYmVyYm9kZW4gYWJ0cmFnZW47bTI7NDIwOzQyMDszLDg1OzEuNjE3LDAwDQowMS4wMDMwO0JhdWdydWJlIGF1c2hlYmVuO20zOzM4MDszOTUsNTsxOCw0MDs3LjI3NywyMA0KMDEuMDA0MDtXYXNzZXJoYWx0dW5nIChCZWRhcmZzcG9zaXRpb24pO2g7NDA7MTI7NjUsMDA7NzgwLDAwDQowMi4wMDEwO1NhdWJlcmtlaXRzc2NoaWNodCBDMTIvMTU7bTI7MTYwOzE2MDsxNCwyMDsyLjI3MiwwMA0KMDIuMDAyMDtCb2RlbnBsYXR0ZSBDMzAvMzc7bTM7NDIsNTs0Miw1OzIzOCw1MDsxMC4xMzYsMjUNCjAyLjAwMzA7QmV0b25zdGFobCBCNTAwQjt0OzYsMjU7NiwxODsxLjQ4MCwwMDs5LjE0Niw0MA0KMDIuMDA0MDtXw6RuZGUgT3J0YmV0b24gQzI1LzMwO20yOzMxMDszMTgsNDs5Niw3NTszMC44MDUsMjANCjAyLjAwNTA7RnVnZW5ibGVjaCBBcmJlaXRzZnVnZTttOzg1Ozg1OzIzLDkwOzIuMDMxLDUwDQo=</cbc:EmbeddedDocumentBinaryObject>
+    </cac:Attachment>
+  </cac:AdditionalDocumentReference>
+  <cac:ProjectReference>
+    <cbc:ID>BSP-2026-117</cbc:ID>
+  </cac:ProjectReference>
+  <cac:AccountingSupplierParty>
+    <cac:Party>
+      <cbc:EndpointID schemeID="EM">rechnung@muster-rohbau.example</cbc:EndpointID>
+      <cac:PostalAddress>
+        <cbc:StreetName>Beispielweg 1</cbc:StreetName>
+        <cbc:CityName>Musterstadt</cbc:CityName>
+        <cbc:PostalZone>12345</cbc:PostalZone>
+        <cac:Country>
+          <cbc:IdentificationCode>DE</cbc:IdentificationCode>
+        </cac:Country>
+      </cac:PostalAddress>
+      <cac:PartyTaxScheme>
+        <cbc:CompanyID>DE123456789</cbc:CompanyID>
+        <cac:TaxScheme>
+          <cbc:ID>VAT</cbc:ID>
+        </cac:TaxScheme>
+      </cac:PartyTaxScheme>
+      <cac:PartyLegalEntity>
+        <cbc:RegistrationName>Muster Rohbau GmbH</cbc:RegistrationName>
+        <cbc:CompanyID>HRB 00000 (Beispiel)</cbc:CompanyID>
+      </cac:PartyLegalEntity>
+      <cac:Contact>
+        <cbc:Name>Erika Beispiel</cbc:Name>
+        <cbc:Telephone>+49 30 0000000</cbc:Telephone>
+        <cbc:ElectronicMail>buchhaltung@muster-rohbau.example</cbc:ElectronicMail>
+      </cac:Contact>
+    </cac:Party>
+  </cac:AccountingSupplierParty>
+  <cac:AccountingCustomerParty>
+    <cac:Party>
+      <cbc:EndpointID schemeID="0204">04011000-1234512345-06</cbc:EndpointID>
+      <cac:PostalAddress>
+        <cbc:StreetName>Rathausplatz 1</cbc:StreetName>
+        <cbc:CityName>Beispielstadt</cbc:CityName>
+        <cbc:PostalZone>54321</cbc:PostalZone>
+        <cac:Country>
+          <cbc:IdentificationCode>DE</cbc:IdentificationCode>
+        </cac:Country>
+      </cac:PostalAddress>
+      <cac:PartyLegalEntity>
+        <cbc:RegistrationName>Beispielstadt – Amt für Hochbau</cbc:RegistrationName>
+      </cac:PartyLegalEntity>
+    </cac:Party>
+  </cac:AccountingCustomerParty>
+  <cac:PaymentMeans>
+    <cbc:PaymentMeansCode>58</cbc:PaymentMeansCode>
+    <cbc:PaymentID>SR-2026-117</cbc:PaymentID>
+    <cac:PayeeFinancialAccount>
+      <cbc:ID>DE02120300000000202051</cbc:ID>
+      <cbc:Name>Muster Rohbau GmbH</cbc:Name>
+    </cac:PayeeFinancialAccount>
+  </cac:PaymentMeans>
+  <cac:PaymentTerms>
+    <cbc:Note>Zahlbar innerhalb von 30 Tagen nach Zugang (VOB/B § 16 Abs. 3).</cbc:Note>
+  </cac:PaymentTerms>
+  <cac:TaxTotal>
+    <cbc:TaxAmount currencyID="EUR">12647.45</cbc:TaxAmount>
+    <cac:TaxSubtotal>
+      <cbc:TaxableAmount currencyID="EUR">66565.55</cbc:TaxableAmount>
+      <cbc:TaxAmount currencyID="EUR">12647.45</cbc:TaxAmount>
+      <cac:TaxCategory>
+        <cbc:ID>S</cbc:ID>
+        <cbc:Percent>19</cbc:Percent>
+        <cac:TaxScheme>
+          <cbc:ID>VAT</cbc:ID>
+        </cac:TaxScheme>
+      </cac:TaxCategory>
+    </cac:TaxSubtotal>
+  </cac:TaxTotal>
+  <cac:LegalMonetaryTotal>
+    <cbc:LineExtensionAmount currencyID="EUR">66565.55</cbc:LineExtensionAmount>
+    <cbc:TaxExclusiveAmount currencyID="EUR">66565.55</cbc:TaxExclusiveAmount>
+    <cbc:TaxInclusiveAmount currencyID="EUR">79213.00</cbc:TaxInclusiveAmount>
+    <cbc:PrepaidAmount currencyID="EUR">47704.22</cbc:PrepaidAmount>
+    <cbc:PayableAmount currencyID="EUR">31508.78</cbc:PayableAmount>
+  </cac:LegalMonetaryTotal>
+  <cac:InvoiceLine>
+    <cbc:ID>01.0010</cbc:ID>
+    <cbc:InvoicedQuantity unitCode="LS">1</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="EUR">2500.00</cbc:LineExtensionAmount>
+    <cac:Item>
+      <cbc:Name>Baustelleneinrichtung</cbc:Name>
+      <cac:SellersItemIdentification>
+        <cbc:ID>01.0010</cbc:ID>
+      </cac:SellersItemIdentification>
+      <cac:ClassifiedTaxCategory>
+        <cbc:ID>S</cbc:ID>
+        <cbc:Percent>19</cbc:Percent>
+        <cac:TaxScheme>
+          <cbc:ID>VAT</cbc:ID>
+        </cac:TaxScheme>
+      </cac:ClassifiedTaxCategory>
+    </cac:Item>
+    <cac:Price>
+      <cbc:PriceAmount currencyID="EUR">2500.00</cbc:PriceAmount>
+    </cac:Price>
+  </cac:InvoiceLine>
+  <cac:InvoiceLine>
+    <cbc:ID>01.0020</cbc:ID>
+    <cbc:InvoicedQuantity unitCode="MTK">420</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="EUR">1617.00</cbc:LineExtensionAmount>
+    <cac:Item>
+      <cbc:Name>Oberboden abtragen</cbc:Name>
+      <cac:SellersItemIdentification>
+        <cbc:ID>01.0020</cbc:ID>
+      </cac:SellersItemIdentification>
+      <cac:ClassifiedTaxCategory>
+        <cbc:ID>S</cbc:ID>
+        <cbc:Percent>19</cbc:Percent>
+        <cac:TaxScheme>
+          <cbc:ID>VAT</cbc:ID>
+        </cac:TaxScheme>
+      </cac:ClassifiedTaxCategory>
+    </cac:Item>
+    <cac:Price>
+      <cbc:PriceAmount currencyID="EUR">3.85</cbc:PriceAmount>
+    </cac:Price>
+  </cac:InvoiceLine>
+  <cac:InvoiceLine>
+    <cbc:ID>01.0030</cbc:ID>
+    <cbc:InvoicedQuantity unitCode="MTQ">395.5</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="EUR">7277.20</cbc:LineExtensionAmount>
+    <cac:Item>
+      <cbc:Name>Baugrube ausheben</cbc:Name>
+      <cac:SellersItemIdentification>
+        <cbc:ID>01.0030</cbc:ID>
+      </cac:SellersItemIdentification>
+      <cac:ClassifiedTaxCategory>
+        <cbc:ID>S</cbc:ID>
+        <cbc:Percent>19</cbc:Percent>
+        <cac:TaxScheme>
+          <cbc:ID>VAT</cbc:ID>
+        </cac:TaxScheme>
+      </cac:ClassifiedTaxCategory>
+    </cac:Item>
+    <cac:Price>
+      <cbc:PriceAmount currencyID="EUR">18.40</cbc:PriceAmount>
+    </cac:Price>
+  </cac:InvoiceLine>
+  <cac:InvoiceLine>
+    <cbc:ID>01.0040</cbc:ID>
+    <cbc:InvoicedQuantity unitCode="HUR">12</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="EUR">780.00</cbc:LineExtensionAmount>
+    <cac:Item>
+      <cbc:Name>Wasserhaltung (Bedarfsposition)</cbc:Name>
+      <cac:SellersItemIdentification>
+        <cbc:ID>01.0040</cbc:ID>
+      </cac:SellersItemIdentification>
+      <cac:ClassifiedTaxCategory>
+        <cbc:ID>S</cbc:ID>
+        <cbc:Percent>19</cbc:Percent>
+        <cac:TaxScheme>
+          <cbc:ID>VAT</cbc:ID>
+        </cac:TaxScheme>
+      </cac:ClassifiedTaxCategory>
+    </cac:Item>
+    <cac:Price>
+      <cbc:PriceAmount currencyID="EUR">65.00</cbc:PriceAmount>
+    </cac:Price>
+  </cac:InvoiceLine>
+  <cac:InvoiceLine>
+    <cbc:ID>02.0010</cbc:ID>
+    <cbc:InvoicedQuantity unitCode="MTK">160</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="EUR">2272.00</cbc:LineExtensionAmount>
+    <cac:Item>
+      <cbc:Name>Sauberkeitsschicht C12/15</cbc:Name>
+      <cac:SellersItemIdentification>
+        <cbc:ID>02.0010</cbc:ID>
+      </cac:SellersItemIdentification>
+      <cac:ClassifiedTaxCategory>
+        <cbc:ID>S</cbc:ID>
+        <cbc:Percent>19</cbc:Percent>
+        <cac:TaxScheme>
+          <cbc:ID>VAT</cbc:ID>
+        </cac:TaxScheme>
+      </cac:ClassifiedTaxCategory>
+    </cac:Item>
+    <cac:Price>
+      <cbc:PriceAmount currencyID="EUR">14.20</cbc:PriceAmount>
+    </cac:Price>
+  </cac:InvoiceLine>
+  <cac:InvoiceLine>
+    <cbc:ID>02.0020</cbc:ID>
+    <cbc:InvoicedQuantity unitCode="MTQ">42.5</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="EUR">10136.25</cbc:LineExtensionAmount>
+    <cac:Item>
+      <cbc:Name>Bodenplatte C30/37</cbc:Name>
+      <cac:SellersItemIdentification>
+        <cbc:ID>02.0020</cbc:ID>
+      </cac:SellersItemIdentification>
+      <cac:ClassifiedTaxCategory>
+        <cbc:ID>S</cbc:ID>
+        <cbc:Percent>19</cbc:Percent>
+        <cac:TaxScheme>
+          <cbc:ID>VAT</cbc:ID>
+        </cac:TaxScheme>
+      </cac:ClassifiedTaxCategory>
+    </cac:Item>
+    <cac:Price>
+      <cbc:PriceAmount currencyID="EUR">238.50</cbc:PriceAmount>
+    </cac:Price>
+  </cac:InvoiceLine>
+  <cac:InvoiceLine>
+    <cbc:ID>02.0030</cbc:ID>
+    <cbc:InvoicedQuantity unitCode="TNE">6.18</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="EUR">9146.40</cbc:LineExtensionAmount>
+    <cac:Item>
+      <cbc:Name>Betonstahl B500B</cbc:Name>
+      <cac:SellersItemIdentification>
+        <cbc:ID>02.0030</cbc:ID>
+      </cac:SellersItemIdentification>
+      <cac:ClassifiedTaxCategory>
+        <cbc:ID>S</cbc:ID>
+        <cbc:Percent>19</cbc:Percent>
+        <cac:TaxScheme>
+          <cbc:ID>VAT</cbc:ID>
+        </cac:TaxScheme>
+      </cac:ClassifiedTaxCategory>
+    </cac:Item>
+    <cac:Price>
+      <cbc:PriceAmount currencyID="EUR">1480.00</cbc:PriceAmount>
+    </cac:Price>
+  </cac:InvoiceLine>
+  <cac:InvoiceLine>
+    <cbc:ID>02.0040</cbc:ID>
+    <cbc:InvoicedQuantity unitCode="MTK">318.4</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="EUR">30805.20</cbc:LineExtensionAmount>
+    <cac:Item>
+      <cbc:Name>Wände Ortbeton C25/30</cbc:Name>
+      <cac:SellersItemIdentification>
+        <cbc:ID>02.0040</cbc:ID>
+      </cac:SellersItemIdentification>
+      <cac:ClassifiedTaxCategory>
+        <cbc:ID>S</cbc:ID>
+        <cbc:Percent>19</cbc:Percent>
+        <cac:TaxScheme>
+          <cbc:ID>VAT</cbc:ID>
+        </cac:TaxScheme>
+      </cac:ClassifiedTaxCategory>
+    </cac:Item>
+    <cac:Price>
+      <cbc:PriceAmount currencyID="EUR">96.75</cbc:PriceAmount>
+    </cac:Price>
+  </cac:InvoiceLine>
+  <cac:InvoiceLine>
+    <cbc:ID>02.0050</cbc:ID>
+    <cbc:InvoicedQuantity unitCode="MTR">85</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="EUR">2031.50</cbc:LineExtensionAmount>
+    <cac:Item>
+      <cbc:Name>Fugenblech Arbeitsfuge</cbc:Name>
+      <cac:SellersItemIdentification>
+        <cbc:ID>02.0050</cbc:ID>
+      </cac:SellersItemIdentification>
+      <cac:ClassifiedTaxCategory>
+        <cbc:ID>S</cbc:ID>
+        <cbc:Percent>19</cbc:Percent>
+        <cac:TaxScheme>
+          <cbc:ID>VAT</cbc:ID>
+        </cac:TaxScheme>
+      </cac:ClassifiedTaxCategory>
+    </cac:Item>
+    <cac:Price>
+      <cbc:PriceAmount currencyID="EUR">23.90</cbc:PriceAmount>
+    </cac:Price>
+  </cac:InvoiceLine>
+</ubl:Invoice>

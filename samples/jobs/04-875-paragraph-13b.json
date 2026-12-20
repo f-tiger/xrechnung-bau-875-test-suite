@@ -1,0 +1,39 @@
+{
+  "_comment": "SYNTHETISCHES BEISPIEL – alle Firmen, Adressen, IDs und Beträge sind frei erfunden. Nachunternehmer an Generalunternehmer: Bauleistung mit Steuerschuldnerschaft des Leistungsempfängers (§ 13b Abs. 2 Nr. 4, Abs. 5 UStG) – Kategorie AE, 0 %.",
+  "mode": "cumulative",
+  "invoice": {
+    "typeCode": "875",
+    "sequence": 1,
+    "number": "NU-AR-2026-031-01",
+    "issueDate": "2026-04-03",
+    "dueDate": "2026-04-24",
+    "buyerReference": "GU-NU-031",
+    "orderReference": "NU-VERTRAG-031",
+    "projectReference": "BSP-2026-117",
+    "period": { "start": "2026-03-01", "end": "2026-03-31" }
+  },
+  "seller": {
+    "name": "Beispiel Betonbau Nachunternehmer GmbH",
+    "address": { "street": "Werkstraße 7", "city": "Musterdorf", "postcode": "23456", "country": "DE" },
+    "vatId": "DE111111111",
+    "electronicAddress": { "scheme": "EM", "value": "rechnung@betonbau-nu.example" },
+    "contact": { "name": "Max Muster", "phone": "+49 40 0000000", "email": "info@betonbau-nu.example" }
+  },
+  "buyer": {
+    "name": "Muster Rohbau GmbH",
+    "address": { "street": "Beispielweg 1", "city": "Musterstadt", "postcode": "12345", "country": "DE" },
+    "vatId": "DE123456789",
+    "electronicAddress": { "scheme": "EM", "value": "rechnung@muster-rohbau.example" }
+  },
+  "payment": {
+    "iban": "DE02120300000000202051",
+    "accountName": "Beispiel Betonbau Nachunternehmer GmbH",
+    "terms": "Zahlbar innerhalb von 21 Tagen nach Zugang ohne Abzug."
+  },
+  "vat": { "mode": "reverse-charge" },
+  "retention": { "percent": "5", "mode": "allowance" },
+  "cumulative": {
+    "02.0010": "160",
+    "02.0020": "20.000"
+  }
+}

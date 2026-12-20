@@ -1,0 +1,39 @@
+name: KoSIT validation
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - name: Install
+        run: npm ci
+      - name: Unit tests
+        run: npm test
+      - name: Regenerate samples and fail on drift
+        run: |
+          node scripts/build-samples.mjs
+          git diff --exit-code -- samples/xrechnung
+      - name: Validate samples with official KoSIT validator (XRechnung 3.0.2)
+        run: bash scripts/validate.sh
+      - name: Upload validation reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: kosit-reports
+          path: reports/

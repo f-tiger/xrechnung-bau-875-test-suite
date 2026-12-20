@@ -1,0 +1,45 @@
+{
+  "name": "xrechnung-bau",
+  "version": "0.1.0",
+  "description": "GAEB DA XML (X84/X86) → XRechnung 3.0 UBL für Bau-Abschlags- und Schlussrechnungen (875/876/877) mit kumulierter Abrechnung, BT-113-Abzug, Sicherheitseinbehalt und § 13b. Beispiele mit dem offiziellen KoSIT-Validator geprüft.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "bin": {
+    "gaeb2xrechnung": "cli/gaeb2xrechnung.mjs"
+  },
+  "files": [
+    "src/",
+    "cli/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test 'test/*.test.mjs'",
+    "samples": "node scripts/build-samples.mjs",
+    "validate": "bash scripts/validate.sh"
+  },
+  "keywords": [
+    "xrechnung",
+    "gaeb",
+    "x86",
+    "abschlagsrechnung",
+    "schlussrechnung",
+    "875",
+    "877",
+    "en16931",
+    "ubl",
+    "e-rechnung",
+    "bau",
+    "vob"
+  ],
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^4.5.7"
+  }
+}

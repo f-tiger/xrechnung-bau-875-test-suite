@@ -1,0 +1,50 @@
+{
+  "_comment": "SYNTHETISCHES BEISPIEL – alle Firmen, Adressen, IDs und Beträge sind frei erfunden. Schlussrechnung an öffentlichen Auftraggeber (Leitweg-ID = KoSIT-Testwert), Abzug beider Abschlagszahlungen über BT-113, 5 % Sicherheitseinbehalt nur als Zahlungshinweis.",
+  "mode": "cumulative",
+  "invoice": {
+    "typeCode": "877",
+    "number": "SR-2026-117",
+    "issueDate": "2026-07-10",
+    "dueDate": "2026-08-09",
+    "buyerReference": "04011000-1234512345-06",
+    "orderReference": "BEST-4711",
+    "contractReference": "BV-2026-117",
+    "projectReference": "BSP-2026-117",
+    "period": { "start": "2026-03-01", "end": "2026-06-30" }
+  },
+  "seller": {
+    "name": "Muster Rohbau GmbH",
+    "address": { "street": "Beispielweg 1", "city": "Musterstadt", "postcode": "12345", "country": "DE" },
+    "vatId": "DE123456789",
+    "registrationId": "HRB 00000 (Beispiel)",
+    "electronicAddress": { "scheme": "EM", "value": "rechnung@muster-rohbau.example" },
+    "contact": { "name": "Erika Beispiel", "phone": "+49 30 0000000", "email": "buchhaltung@muster-rohbau.example" }
+  },
+  "buyer": {
+    "name": "Beispielstadt – Amt für Hochbau",
+    "address": { "street": "Rathausplatz 1", "city": "Beispielstadt", "postcode": "54321", "country": "DE" },
+    "electronicAddress": { "scheme": "0204", "value": "04011000-1234512345-06" }
+  },
+  "payment": {
+    "iban": "DE02120300000000202051",
+    "accountName": "Muster Rohbau GmbH",
+    "terms": "Zahlbar innerhalb von 30 Tagen nach Zugang (VOB/B § 16 Abs. 3)."
+  },
+  "vat": { "mode": "standard", "rate": "19" },
+  "retention": { "percent": "5" },
+  "cumulative": {
+    "01.0010": "1",
+    "01.0020": "420",
+    "01.0030": "395.500",
+    "01.0040": "12",
+    "02.0010": "160",
+    "02.0020": "42.500",
+    "02.0030": "6.180",
+    "02.0040": "318.400",
+    "02.0050": "85"
+  },
+  "previousPayments": [
+    { "number": "AR-2026-117-01", "issueDate": "2026-04-02", "paidDate": "2026-04-20", "net": "17514.39", "vat": "3327.73" },
+    { "number": "AR-2026-117-02", "issueDate": "2026-05-04", "paidDate": "2026-05-22", "net": "22573.19", "vat": "4288.91" }
+  ]
+}
